@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-01T04:29:50+00:00",
+  "generatedAt": "2026-11-03T19:04:00+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-obras-y-servicios-publicos-y-sociales-credito-y-vivienda-edison-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-obras-y-servicios-publicos-y-sociales-credito-y-vivienda-edison-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1D8SQ7s4vKjbQdNeVZ5rfHCC6J7w-pWOQ",
-      "priceDate": "2026-09-01",
-      "sourceHash": "dd882becda6e8663f73d6655793f145aff7fe6ebdd39301e106a3a4754df179e",
+      "priceDate": "2026-10-01",
+      "sourceHash": "9c86ab245d8b6cdc0ef66a34c3da545c37a64ec37b3d77ee97d261dbfa2eb700",
       "schedule": {
         "name": "Cooperativa de Saturnino María Laspiur",
-        "validFrom": "2026-10-01",
+        "validFrom": "2026-11-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -24,27 +24,27 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 175.73
+                    "pricePerKwh": 176.5
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 177.07
+                    "pricePerKwh": 177.84
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 178.4
+                    "pricePerKwh": 179.17
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 180.27
+                    "pricePerKwh": 181.04
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 277.48
+                    "pricePerKwh": 278.25
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 278.14
+                    "pricePerKwh": 278.92
                   }
                 ]
               },
@@ -54,27 +54,27 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 177.19
+                    "pricePerKwh": 177.96
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 178.53
+                    "pricePerKwh": 179.31
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 179.86
+                    "pricePerKwh": 180.63
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 181.73
+                    "pricePerKwh": 182.51
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 278.94
+                    "pricePerKwh": 279.72
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 279.61
+                    "pricePerKwh": 280.38
                   }
                 ]
               },
@@ -84,27 +84,27 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 178.61
+                    "pricePerKwh": 179.38
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 179.95
+                    "pricePerKwh": 180.72
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 181.28
+                    "pricePerKwh": 182.05
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 183.15
+                    "pricePerKwh": 183.92
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 280.36
+                    "pricePerKwh": 281.13
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 281.02
+                    "pricePerKwh": 281.8
                   }
                 ]
               },
@@ -114,27 +114,27 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 181.53
+                    "pricePerKwh": 182.31
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 182.88
+                    "pricePerKwh": 183.65
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 184.2
+                    "pricePerKwh": 184.98
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 186.08
+                    "pricePerKwh": 186.85
                   },
                   {
                     "sizeKwh": 50.0,
-                    "pricePerKwh": 283.29
+                    "pricePerKwh": 284.06
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 283.95
+                    "pricePerKwh": 284.72
                   }
                 ]
               }
@@ -150,23 +150,23 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 272.94
+                    "pricePerKwh": 273.71
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 274.28
+                    "pricePerKwh": 275.05
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 275.61
+                    "pricePerKwh": 276.38
                   },
                   {
                     "sizeKwh": 100.0,
-                    "pricePerKwh": 277.48
+                    "pricePerKwh": 278.25
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 278.14
+                    "pricePerKwh": 278.92
                   }
                 ]
               },
@@ -176,23 +176,23 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 274.4
+                    "pricePerKwh": 275.17
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 275.74
+                    "pricePerKwh": 276.52
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 277.07
+                    "pricePerKwh": 277.84
                   },
                   {
                     "sizeKwh": 100.0,
-                    "pricePerKwh": 278.94
+                    "pricePerKwh": 279.72
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 279.61
+                    "pricePerKwh": 280.38
                   }
                 ]
               },
@@ -202,23 +202,23 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 275.82
+                    "pricePerKwh": 276.59
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 277.16
+                    "pricePerKwh": 277.93
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 278.49
+                    "pricePerKwh": 279.26
                   },
                   {
                     "sizeKwh": 100.0,
-                    "pricePerKwh": 280.36
+                    "pricePerKwh": 281.13
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 281.02
+                    "pricePerKwh": 281.8
                   }
                 ]
               },
@@ -228,23 +228,23 @@
                 "tiers": [
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 278.74
+                    "pricePerKwh": 279.52
                   },
                   {
                     "sizeKwh": 20.0,
-                    "pricePerKwh": 280.09
+                    "pricePerKwh": 280.86
                   },
                   {
                     "sizeKwh": 40.0,
-                    "pricePerKwh": 281.41
+                    "pricePerKwh": 282.19
                   },
                   {
                     "sizeKwh": 100.0,
-                    "pricePerKwh": 283.29
+                    "pricePerKwh": 284.06
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 283.95
+                    "pricePerKwh": 284.72
                   }
                 ]
               }

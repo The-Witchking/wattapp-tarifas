@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-01T03:43:09+00:00",
+  "generatedAt": "2026-11-03T18:57:58+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-luz-y-fuerza-motriz-y-agua-corriente-el-parador-de-la-montana-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-luz-y-fuerza-motriz-y-agua-corriente-el-parador-de-la-montana-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=19qv9gJPjSLYCN3bftoGfqAgdSJDHSvcy",
-      "priceDate": "2026-09-01",
-      "sourceHash": "6d75d40c713331950b461ce1cdcd43810d84361a2e863f62c33633cc34c0352d",
+      "priceDate": "2026-10-01",
+      "sourceHash": "e06be40ac955cd1f4c628957459abd956fc934b6ba1bc4d31955cad59db57107",
       "schedule": {
         "name": "Cooperativa de el Parador de la Montaña",
-        "validFrom": "2026-10-01",
+        "validFrom": "2026-11-01",
         "minimumBillableKwh": 60.0,
         "levels": [
           {
@@ -24,11 +24,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 312.42
+                    "pricePerKwh": 309.13
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 399.38
+                    "pricePerKwh": 406.34
                   }
                 ]
               },
@@ -38,11 +38,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 315.5
+                    "pricePerKwh": 312.26
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 402.46
+                    "pricePerKwh": 409.47
                   }
                 ]
               },
@@ -52,11 +52,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 318.47
+                    "pricePerKwh": 315.28
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 405.43
+                    "pricePerKwh": 412.49
                   }
                 ]
               },
@@ -66,11 +66,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 324.63
+                    "pricePerKwh": 321.53
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 411.59
+                    "pricePerKwh": 418.74
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 399.38
+                    "pricePerKwh": 406.34
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 402.46
+                    "pricePerKwh": 409.47
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 405.43
+                    "pricePerKwh": 412.49
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 411.59
+                    "pricePerKwh": 418.74
                   }
                 ]
               }

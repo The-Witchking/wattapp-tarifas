@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-03T18:56:55+00:00",
+  "sources": [
+    {
+      "provider": "cooperativa-de-provision-de-obras-y-servicios-publicos-y-sociales-de-colonia-almada-ltda",
+      "variant": "ERSEP",
+      "sourceFile": "cooperativa-de-provision-de-obras-y-servicios-publicos-y-sociales-de-colonia-almada-ltda.pdf",
+      "sourceUrl": "https://drive.google.com/uc?export=download&id=192esgOr-IyMZtfjMCiB4her0ZRWC5p2O",
+      "priceDate": "2026-10-01",
+      "sourceHash": "6eebbb1870fda41e160c88f2d73eedbd8ad80ba792a0659425b95ce04389109a",
+      "schedule": {
+        "name": "Cooperativa de Colonia Almada",
+        "validFrom": "2026-11-01",
+        "minimumBillableKwh": 22.0,
+        "levels": [
+          {
+            "id": "SEF",
+            "name": "Con subsidio",
+            "ranges": [
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 146.47
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 147.42
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 151.7
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 248.91
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 700.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 147.87
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 148.82
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 153.1
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 250.31
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 1400.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 149.22
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 150.17
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 154.45
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 251.66
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": null,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 152.02
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 152.97
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 157.25
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 254.46
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "NOSEF",
+            "name": "Sin subsidio",
+            "ranges": [
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 243.68
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 244.63
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 248.91
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 700.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 245.08
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 246.03
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 250.31
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 1400.0,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 246.43
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 247.38
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 251.66
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": null,
+                "fixedCharge": 0.0,
+                "tiers": [
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 249.23
+                  },
+                  {
+                    "sizeKwh": 50.0,
+                    "pricePerKwh": 250.18
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 254.46
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

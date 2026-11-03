@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-01T03:51:07+00:00",
+  "generatedAt": "2026-11-03T19:04:13+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-servicios-publicos-de-simbolar-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-servicios-publicos-de-simbolar-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1OFN6Flfu98RbgW_3m9LDzaG9XXBvDf_x",
-      "priceDate": "2026-09-01",
-      "sourceHash": "72a70a7650b1e4ade3be89d00f75075015a530aacf3276a70351e372250cc351",
+      "priceDate": "2026-10-01",
+      "sourceHash": "b4a9d1b2c7813383c0704a9b7f3d94ea0fe72ffe3de7ecfe8eababe8a8f59048",
       "schedule": {
         "name": "Cooperativa de Simbolar",
-        "validFrom": "2026-10-01",
+        "validFrom": "2026-11-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -24,11 +24,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 97.1101
+                    "pricePerKwh": 98.1606
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.5501
+                    "pricePerKwh": 194.6006
                   }
                 ]
               },
@@ -38,11 +38,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 97.2045
+                    "pricePerKwh": 98.2549
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.6445
+                    "pricePerKwh": 194.6949
                   }
                 ]
               },
@@ -52,11 +52,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 97.2958
+                    "pricePerKwh": 98.3462
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.7358
+                    "pricePerKwh": 194.7862
                   }
                 ]
               },
@@ -66,11 +66,11 @@
                 "tiers": [
                   {
                     "sizeKwh": 150.0,
-                    "pricePerKwh": 97.4846
+                    "pricePerKwh": 98.535
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.9246
+                    "pricePerKwh": 194.975
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.5501
+                    "pricePerKwh": 194.6006
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.6445
+                    "pricePerKwh": 194.6949
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.7358
+                    "pricePerKwh": 194.7862
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 193.9246
+                    "pricePerKwh": 194.975
                   }
                 ]
               }
