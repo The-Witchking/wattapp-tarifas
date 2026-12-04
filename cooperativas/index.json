@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:05:28+00:00",
+  "generatedAt": "2026-12-04T07:39:12+00:00",
   "providers": [
     {
       "id": "cooperativa-de-electricidad-obras-y-servicios-publicos-de-achiras-ltda",
@@ -9,14 +9,6 @@
       "area": "ACHIRAS, CUATRO VIENTOS, RODEO VIEJO, LA AGUADA",
       "users": 1891,
       "validFrom": "2026-11-01"
-    },
-    {
-      "id": "cooperativa-de-electrica-limitada-de-adelia-maria",
-      "name": "Cooperativa de Adelia María",
-      "fullName": "COOPERATIVA DE ELÉCTRICA LIMITADA DE ADELIA MARÍA",
-      "area": "Adelia María, Monte de los Gauchos y Zona Rural de la Perla, Punta del Agua, La Loma, La Brianza y la Mercantil.",
-      "users": 4655,
-      "validFrom": "2026-10-01"
     },
     {
       "id": "cooperativa-de-obras-servicios-publicos-sociales-y-desarrollo-regional-de-agua-de-oro-y-sierras-chicas-ltada",
@@ -57,14 +49,6 @@
       "area": "ALMAFUERTE",
       "users": 5939,
       "validFrom": "2026-11-01"
-    },
-    {
-      "id": "cooperativa-alpacorralense-de-electricidad-y-de-servicios-publicos-ltda",
-      "name": "Cooperativa de Alpa Corral",
-      "fullName": "COOPERATIVA ALPACORRALENSE DE ELECTRICIDAD Y DE SERVICIOS PÚBLICOS LTDA.",
-      "area": "Alpa Corral, Unión de los ríos, Villa Jorcoricó.",
-      "users": 1436,
-      "validFrom": "2026-10-01"
     },
     {
       "id": "cooperativa-de-servicios-publicos-altos-de-chipion-ltada",
@@ -659,14 +643,6 @@
       "validFrom": "2026-11-01"
     },
     {
-      "id": "cooperativa-electrica-y-de-obras-y-servicios-publicos-de-monte-buey-ltda",
-      "name": "Cooperativa de Monte Buey",
-      "fullName": "COOPERATIVA ELÉCTRICA Y DE OBRAS Y SERVICIOS PÚBLICOS DE MONTE BUEY LTDA.",
-      "area": "Monte Buey, Saladillo.",
-      "users": 3850,
-      "validFrom": "2026-11-01"
-    },
-    {
       "id": "cooperativa-de-obras-y-servicios-publicos-de-monte-cristo-ltda",
       "name": "Cooperativa de Monte Cristo",
       "fullName": "COOPERATIVA DE OBRAS Y SERVICIOS PUBLICOS DE MONTE CRISTO LTDA.",
@@ -937,14 +913,6 @@
       "area": "Santa Rosa de Calamuchita.",
       "users": 8827,
       "validFrom": "2026-11-01"
-    },
-    {
-      "id": "cooperativa-de-electricidad-y-servicios-publicos-de-sarmiento-ltda",
-      "name": "Cooperativa de Sarmiento",
-      "fullName": "COOPERATIVA DE ELECTRICIDAD Y SERVICIOS PÚBLICOS DE SARMIENTO LTDA.",
-      "area": "Sarmiento, Avellaneda, Paraje el monte, Macha, Villa Gutierrez, Juan García, Cañada de Río Pinto, Río los Sauce, Agua de las Piedras, Villa Albertina, Cerro Negro, Mula Muerta, RN9.",
-      "users": 1366,
-      "validFrom": "2026-10-01"
     },
     {
       "id": "cooperativa-de-obras-y-servicios-publicos-y-sociales-credito-y-vivienda-edison-ltda",
@@ -1272,14 +1240,6 @@
       "fullName": "COOPERATIVA DE SERVICIOS PÚBLICOS DE LA PAQUITA LTDA.",
       "area": "La Paquita",
       "users": 299,
-      "validFrom": "2026-11-01"
-    },
-    {
-      "id": "la-para-cooperativa-de-electricidad-vivienda-y-servicios-publicos-ltda",
-      "name": "Cooperativa de la Para",
-      "fullName": "LA PARA COOPERATIVA DE ELECTRICIDAD VIVIENDA Y SERVICIOS PUBLICOS LTDA.",
-      "area": "La Para.",
-      "users": 2107,
       "validFrom": "2026-11-01"
     },
     {
