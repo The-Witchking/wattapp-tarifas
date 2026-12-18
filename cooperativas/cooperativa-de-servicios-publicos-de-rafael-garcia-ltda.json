@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:02:58+00:00",
+  "generatedAt": "2026-12-18T23:06:34+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-servicios-publicos-de-rafael-garcia-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-servicios-publicos-de-rafael-garcia-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1J_KuBN5slHCkfjg6gee4TQyAC61E36_g",
-      "priceDate": "2026-10-01",
-      "sourceHash": "4a85154f1c0c9a7d7bc885e3acbeed152e16ca6b97f96e4a64071ea96f9e7612",
+      "priceDate": "2026-12-01",
+      "sourceHash": "f4dd49c502e5fb961422685876330518abfa4b0f98427147bf24da14b45db40f",
       "schedule": {
         "name": "Cooperativa de Rafael García",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 25.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 265.37
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 275.26
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 362.58
+                    "pricePerKwh": 372.24
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 266.55
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 276.47
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 363.76
+                    "pricePerKwh": 373.45
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 267.69
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 277.63
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 364.9
+                    "pricePerKwh": 374.61
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 270.05
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 280.04
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 367.26
+                    "pricePerKwh": 377.02
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 362.58
+                    "pricePerKwh": 372.24
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 363.76
+                    "pricePerKwh": 373.45
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 364.9
+                    "pricePerKwh": 374.61
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 367.26
+                    "pricePerKwh": 377.02
                   }
                 ]
               }

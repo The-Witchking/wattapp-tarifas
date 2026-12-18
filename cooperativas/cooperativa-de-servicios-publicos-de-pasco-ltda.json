@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:02:40+00:00",
+  "generatedAt": "2026-12-18T23:06:22+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-servicios-publicos-de-pasco-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-servicios-publicos-de-pasco-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1dwQTOPFYRHO_GKYAzxlchpgCIqGabmm_",
-      "priceDate": "2026-10-01",
-      "sourceHash": "3b5d3fef997d55c35a7434d5f1ca5b47f521174e4cbb4d1c350660c484276b48",
+      "priceDate": "2026-12-01",
+      "sourceHash": "70692adf9fbb6da78d4370f795ca48f1157862b8f011e5fe1cd0193a5e2c4668",
       "schedule": {
         "name": "Cooperativa de Pasco",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 1004.39,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 220.04
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 222.21
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 317.25
+                    "pricePerKwh": 319.19
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 1004.39,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 220.04
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 222.21
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 317.25
+                    "pricePerKwh": 319.19
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 1004.39,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 221.8
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 223.98
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 319.01
+                    "pricePerKwh": 320.96
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 1004.39,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 223.51
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 225.68
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 320.72
+                    "pricePerKwh": 322.66
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 317.25
+                    "pricePerKwh": 319.19
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 317.25
+                    "pricePerKwh": 319.19
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 319.01
+                    "pricePerKwh": 320.96
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 320.72
+                    "pricePerKwh": 322.66
                   }
                 ]
               }

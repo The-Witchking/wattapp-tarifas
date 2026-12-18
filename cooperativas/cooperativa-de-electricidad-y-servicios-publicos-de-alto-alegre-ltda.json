@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T23:00:27+00:00",
+  "sources": [
+    {
+      "provider": "cooperativa-de-electricidad-y-servicios-publicos-de-alto-alegre-ltda",
+      "variant": "ERSEP",
+      "sourceFile": "cooperativa-de-electricidad-y-servicios-publicos-de-alto-alegre-ltda.pdf",
+      "sourceUrl": "https://drive.google.com/uc?export=download&id=1c4RNvPU7d2EO4AIBemg5qB-FyoyOLHNU",
+      "priceDate": "2026-12-01",
+      "sourceHash": "6b8c699ec3096fd806b2341a45e3cf8687e335ff4f0bd28660f3804bfe74a97d",
+      "schedule": {
+        "name": "Cooperativa de Alto Alegre",
+        "validFrom": "2026-12-01",
+        "minimumBillableKwh": 0.0,
+        "levels": [
+          {
+            "id": "SEF",
+            "name": "Con subsidio",
+            "ranges": [
+              {
+                "upperLimitKwh": 120.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 233.1
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 330.08
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 233.1
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 330.08
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 700.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 235.16
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 332.14
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": null,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 237.19
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 334.17
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "NOSEF",
+            "name": "Sin subsidio",
+            "ranges": [
+              {
+                "upperLimitKwh": 120.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 330.08
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 330.08
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 700.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 332.14
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": null,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 334.17
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

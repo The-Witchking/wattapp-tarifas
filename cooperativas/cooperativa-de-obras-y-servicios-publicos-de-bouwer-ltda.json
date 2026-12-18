@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T18:56:00+00:00",
+  "generatedAt": "2026-12-18T23:00:59+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-obras-y-servicios-publicos-de-bouwer-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-obras-y-servicios-publicos-de-bouwer-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1hJGotgOrxUvOY4aPELIrzklciBIEdzT2",
-      "priceDate": "2026-10-01",
-      "sourceHash": "b3a0942010087640d285b8670960748acbd86ded85df1d302a8f20d4fbcc84c8",
+      "priceDate": "2026-12-01",
+      "sourceHash": "2893ff865ecd157bad16582913f25f6ef25aa49a7c610e7ffe820a7291eafddf",
       "schedule": {
         "name": "Cooperativa de Bouwer",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 40.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 252.1242
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 261.6595
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 349.3342
+                    "pricePerKwh": 358.6395
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 253.9971
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 263.5717
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 351.2071
+                    "pricePerKwh": 360.5517
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 255.8078
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 265.4205
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 353.0178
+                    "pricePerKwh": 362.4005
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 259.5539
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 269.2452
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 356.7639
+                    "pricePerKwh": 366.2252
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 349.3342
+                    "pricePerKwh": 358.6395
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 351.2071
+                    "pricePerKwh": 360.5517
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 353.0178
+                    "pricePerKwh": 362.4005
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 356.7639
+                    "pricePerKwh": 366.2252
                   }
                 ]
               }

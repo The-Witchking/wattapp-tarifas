@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:03:55+00:00",
+  "generatedAt": "2026-12-18T23:07:16+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-provision-de-energia-electrica-vivienda-credito-y-servicios-publicos-de-santa-rosa-de-calamuchita",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-provision-de-energia-electrica-vivienda-credito-y-servicios-publicos-de-santa-rosa-de-calamuchita.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1FhRXocyUDPhWwzbp6_e3B_WaV6-kVvMm",
-      "priceDate": "2026-10-01",
-      "sourceHash": "42ef4a94777bf5331131cef27fdf8adb566ec4d98c720103ec6f7da1abe30df1",
+      "priceDate": "2026-12-01",
+      "sourceHash": "bad1522620c7e18c742239a37e6e58608e1225e0bf8ad6a0f045b1b913be388e",
       "schedule": {
         "name": "Cooperativa de Santa Rosa de Calamuchita",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 35.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 259.68
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 269.48
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 356.89
+                    "pricePerKwh": 366.46
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 261.71
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 271.56
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 358.92
+                    "pricePerKwh": 368.54
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 263.68
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 273.56
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 360.89
+                    "pricePerKwh": 370.54
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 267.74
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 277.72
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 364.95
+                    "pricePerKwh": 374.7
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 356.89
+                    "pricePerKwh": 366.46
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 358.92
+                    "pricePerKwh": 368.54
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 360.89
+                    "pricePerKwh": 370.54
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 364.95
+                    "pricePerKwh": 374.7
                   }
                 ]
               }

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:03:00+00:00",
+  "generatedAt": "2026-12-18T23:06:36+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-luz-y-fuerza-de-reduccion-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-luz-y-fuerza-de-reduccion-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1p56KRDIDXaRogoqy306zG89NyKAU7A6L",
-      "priceDate": "2026-10-01",
-      "sourceHash": "b27222b7579881901a5fbd0b55ffad035004e63d45e14f964202e3f2cf6139b8",
+      "priceDate": "2026-12-01",
+      "sourceHash": "65dad5e8b971f2264a1e00f3dfd2f73b77d1164da22fc8d12d510d37a3c15c83",
       "schedule": {
         "name": "Cooperativa de Reducción",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 20.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 245.4747
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 254.87
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 342.6847
+                    "pricePerKwh": 351.85
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 247.5106
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 256.95
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 344.7206
+                    "pricePerKwh": 353.93
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 249.479
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 258.96
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 346.689
+                    "pricePerKwh": 355.94
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 253.5511
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 263.12
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 350.7611
+                    "pricePerKwh": 360.1
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 342.6847
+                    "pricePerKwh": 351.85
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 344.7206
+                    "pricePerKwh": 353.93
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 346.689
+                    "pricePerKwh": 355.94
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 350.7611
+                    "pricePerKwh": 360.1
                   }
                 ]
               }

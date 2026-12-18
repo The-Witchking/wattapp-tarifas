@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:05:17+00:00",
+  "generatedAt": "2026-12-18T23:08:24+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-electricidad-obras-y-serv-publicos-de-san-isidro-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-electricidad-obras-y-serv-publicos-de-san-isidro-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1Ugezc-MAT7ec7DK-PkaYHF2FIDTDNdKk",
-      "priceDate": "2026-10-01",
-      "sourceHash": "84ba6b3c61cecdcae6e7a34d29373fe08e34cf254e8cf17706620fcea8637c98",
+      "priceDate": "2026-12-01",
+      "sourceHash": "9a5d1a7a9ffe72dbd162945667557b0178c1fc51b80d2db33454b69d1bcdff95",
       "schedule": {
         "name": "Cooperativa de Villa San Isidro",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 40.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 278.3
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 280.47
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 375.51
+                    "pricePerKwh": 377.45
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 281.13
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 283.3
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 378.34
+                    "pricePerKwh": 380.28
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 283.87
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 286.04
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 381.08
+                    "pricePerKwh": 383.02
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 289.54
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 291.72
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 386.75
+                    "pricePerKwh": 388.7
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 375.51
+                    "pricePerKwh": 377.45
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 378.34
+                    "pricePerKwh": 380.28
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 381.08
+                    "pricePerKwh": 383.02
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 386.75
+                    "pricePerKwh": 388.7
                   }
                 ]
               }

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T18:55:38+00:00",
+  "generatedAt": "2026-12-18T23:00:44+00:00",
   "sources": [
     {
       "provider": "cooperativa-electrica-servicios-publicos-y-anexos-ltda-ascochinga-la-pampa",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-electrica-servicios-publicos-y-anexos-ltda-ascochinga-la-pampa.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1lJNotfefQQ-3RDr1n4pR7D0DOb0oKwGd",
-      "priceDate": "2026-10-01",
-      "sourceHash": "1108ae795e6e0576dfd2cdf188f414951782d672c78a8445364cffd1c4c9ded0",
+      "priceDate": "2026-12-01",
+      "sourceHash": "76fa76a2101ea4d25b6ee42fc351d049dc093de6dd9002443c870fadb5d513f2",
       "schedule": {
         "name": "Cooperativa de Ascochinga – la Pampa",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 297.94
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 313.5642
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 395.15
+                    "pricePerKwh": 410.5442
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 300.7793
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 316.5031
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 397.9893
+                    "pricePerKwh": 413.4831
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 303.5243
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 319.3445
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 400.7343
+                    "pricePerKwh": 416.3245
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 309.2031
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 325.2227
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 406.4131
+                    "pricePerKwh": 422.2027
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 395.15
+                    "pricePerKwh": 410.5442
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 397.9893
+                    "pricePerKwh": 413.4831
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 400.7343
+                    "pricePerKwh": 416.3245
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 406.4131
+                    "pricePerKwh": 422.2027
                   }
                 ]
               }

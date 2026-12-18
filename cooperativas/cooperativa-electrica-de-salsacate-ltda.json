@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T19:03:13+00:00",
+  "generatedAt": "2026-12-18T23:06:45+00:00",
   "sources": [
     {
       "provider": "cooperativa-electrica-de-salsacate-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-electrica-de-salsacate-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1cx4CLyjbBIiPYV5YUvqGQ272mgI1tM3l",
-      "priceDate": "2026-10-01",
-      "sourceHash": "f159970956fc8dc5ff7eb486008feb455aa2a75398697a2b103b3ea83aeb9907",
+      "priceDate": "2026-12-01",
+      "sourceHash": "c47cff217054a79815362a1c8dc9c5a39b4b7eb2ce8c370d295f72d471b544bb",
       "schedule": {
         "name": "Cooperativa de Salsacate",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 50.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 300.73
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 312.37
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 397.94
+                    "pricePerKwh": 409.35
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 303.85
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 315.57
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 401.06
+                    "pricePerKwh": 412.55
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 306.87
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 318.67
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 404.08
+                    "pricePerKwh": 415.65
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 313.12
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 325.06
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 410.33
+                    "pricePerKwh": 422.04
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 397.94
+                    "pricePerKwh": 409.35
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 401.06
+                    "pricePerKwh": 412.55
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 404.08
+                    "pricePerKwh": 415.65
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 410.33
+                    "pricePerKwh": 422.04
                   }
                 ]
               }

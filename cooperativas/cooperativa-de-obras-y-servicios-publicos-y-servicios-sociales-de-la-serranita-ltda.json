@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T18:59:51+00:00",
+  "generatedAt": "2026-12-18T23:04:18+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-obras-y-servicios-publicos-y-servicios-sociales-de-la-serranita-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-obras-y-servicios-publicos-y-servicios-sociales-de-la-serranita-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1DrxtGmCjN0d0X_AGJ7Gy_iHwkweZfLza",
-      "priceDate": "2026-10-01",
-      "sourceHash": "2066d26ae525609c0b221ba3b8615e99bf795a150d1afcc83852f489d33b3616",
+      "priceDate": "2026-12-01",
+      "sourceHash": "44c7d68560e9eccda7b71e33d2fa3e881555984185b973a1cad6e9612aab01c8",
       "schedule": {
         "name": "Cooperativa de la Serranita",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -23,12 +23,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 273.41
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 275.58
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 370.62
+                    "pricePerKwh": 372.56
                   }
                 ]
               },
@@ -37,12 +37,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 276.24
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 278.41
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 373.45
+                    "pricePerKwh": 375.39
                   }
                 ]
               },
@@ -51,12 +51,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 278.98
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 281.15
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 376.19
+                    "pricePerKwh": 378.13
                   }
                 ]
               },
@@ -65,12 +65,12 @@
                 "fixedCharge": 0.0,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 284.64
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 286.82
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 381.85
+                    "pricePerKwh": 383.8
                   }
                 ]
               }
@@ -86,7 +86,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 370.62
+                    "pricePerKwh": 372.56
                   }
                 ]
               },
@@ -96,7 +96,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 373.45
+                    "pricePerKwh": 375.39
                   }
                 ]
               },
@@ -106,7 +106,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 376.19
+                    "pricePerKwh": 378.13
                   }
                 ]
               },
@@ -116,7 +116,7 @@
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 381.85
+                    "pricePerKwh": 383.8
                   }
                 ]
               }

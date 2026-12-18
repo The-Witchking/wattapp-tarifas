@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T18:58:16+00:00",
+  "generatedAt": "2026-12-18T23:02:57+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-provision-de-obras-y-servicios-publicos-de-gral-baldissera-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-provision-de-obras-y-servicios-publicos-de-gral-baldissera-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1j-qX21kfitXkaT1PHY90MKCuiuwc1PLq",
-      "priceDate": "2026-10-01",
-      "sourceHash": "212459bede658dda7dd49fccd46459d4ace2667db53315192616a6998e9a7503",
+      "priceDate": "2026-12-01",
+      "sourceHash": "8c695e56c93301de0d15f040c8ac2b468dbbc9f7fcc5e299daeb8e575808eba0",
       "schedule": {
         "name": "Cooperativa de General Baldissera",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -19,58 +19,70 @@
             "name": "Con subsidio",
             "ranges": [
               {
-                "upperLimitKwh": 500.0,
-                "fixedCharge": 0.0,
+                "upperLimitKwh": 120.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 263.86
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 243.34
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 361.07
+                    "pricePerKwh": 340.32
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 243.34
+                  },
+                  {
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 273.64
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 370.62
                   }
                 ]
               },
               {
                 "upperLimitKwh": 700.0,
-                "fixedCharge": 0.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 266.18
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 245.71
+                  },
+                  {
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 276.01
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 363.39
-                  }
-                ]
-              },
-              {
-                "upperLimitKwh": 1400.0,
-                "fixedCharge": 0.0,
-                "tiers": [
-                  {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 268.43
-                  },
-                  {
-                    "sizeKwh": null,
-                    "pricePerKwh": 365.64
+                    "pricePerKwh": 372.99
                   }
                 ]
               },
               {
                 "upperLimitKwh": null,
-                "fixedCharge": 0.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 273.09
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 248.0
+                  },
+                  {
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 278.31
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 370.3
+                    "pricePerKwh": 375.29
                   }
                 ]
               }
@@ -81,42 +93,54 @@
             "name": "Sin subsidio",
             "ranges": [
               {
-                "upperLimitKwh": 500.0,
-                "fixedCharge": 0.0,
+                "upperLimitKwh": 120.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 361.07
+                    "pricePerKwh": 340.32
+                  }
+                ]
+              },
+              {
+                "upperLimitKwh": 500.0,
+                "fixedCharge": 3721.41,
+                "tiers": [
+                  {
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 340.32
+                  },
+                  {
+                    "sizeKwh": null,
+                    "pricePerKwh": 370.62
                   }
                 ]
               },
               {
                 "upperLimitKwh": 700.0,
-                "fixedCharge": 0.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
-                    "sizeKwh": null,
-                    "pricePerKwh": 363.39
-                  }
-                ]
-              },
-              {
-                "upperLimitKwh": 1400.0,
-                "fixedCharge": 0.0,
-                "tiers": [
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 342.69
+                  },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 365.64
+                    "pricePerKwh": 372.99
                   }
                 ]
               },
               {
                 "upperLimitKwh": null,
-                "fixedCharge": 0.0,
+                "fixedCharge": 3721.41,
                 "tiers": [
                   {
+                    "sizeKwh": 120.0,
+                    "pricePerKwh": 344.98
+                  },
+                  {
                     "sizeKwh": null,
-                    "pricePerKwh": 370.3
+                    "pricePerKwh": 375.29
                   }
                 ]
               }

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03T18:55:43+00:00",
+  "generatedAt": "2026-12-18T23:00:48+00:00",
   "sources": [
     {
       "provider": "cooperativa-de-obras-y-servicios-publicos-ballesteros-ltda",
       "variant": "ERSEP",
       "sourceFile": "cooperativa-de-obras-y-servicios-publicos-ballesteros-ltda.pdf",
       "sourceUrl": "https://drive.google.com/uc?export=download&id=1uGkKMjMGP-RMSaaeWVooUnX2pRFeOyPr",
-      "priceDate": "2026-10-01",
-      "sourceHash": "97aae2c106ca62f86a47e66628bf0d376f31fe386f7ac957fa1be22f4636284b",
+      "priceDate": "2026-12-01",
+      "sourceHash": "2a571b3e38052fd73266973af57176ac5621b0f081ba50ef940aa52eb0c881c7",
       "schedule": {
         "name": "Cooperativa de Ballesteros",
-        "validFrom": "2026-11-01",
+        "validFrom": "2026-12-01",
         "minimumBillableKwh": 0.0,
         "levels": [
           {
@@ -20,69 +20,69 @@
             "ranges": [
               {
                 "upperLimitKwh": 120.0,
-                "fixedCharge": 2716.66,
+                "fixedCharge": 2838.6,
                 "tiers": [
                   {
-                    "sizeKwh": 150.0,
-                    "pricePerKwh": 192.54
+                    "sizeKwh": 300.0,
+                    "pricePerKwh": 201.09
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 289.75
+                    "pricePerKwh": 298.07
                   }
                 ]
               },
               {
                 "upperLimitKwh": 500.0,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 225.79
+                    "pricePerKwh": 235.07
                   },
                   {
-                    "sizeKwh": 30.0,
-                    "pricePerKwh": 281.13
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 291.62
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 378.34
+                    "pricePerKwh": 388.6
                   }
                 ]
               },
               {
                 "upperLimitKwh": 700.0,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 259.61
+                    "pricePerKwh": 269.63
                   },
                   {
-                    "sizeKwh": 30.0,
-                    "pricePerKwh": 286.96
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 297.58
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 384.17
+                    "pricePerKwh": 394.56
                   }
                 ]
               },
               {
                 "upperLimitKwh": null,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 286.69
+                    "pricePerKwh": 297.3
                   },
                   {
-                    "sizeKwh": 30.0,
-                    "pricePerKwh": 302.83
+                    "sizeKwh": 180.0,
+                    "pricePerKwh": 313.79
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 400.04
+                    "pricePerKwh": 410.77
                   }
                 ]
               }
@@ -94,53 +94,53 @@
             "ranges": [
               {
                 "upperLimitKwh": 120.0,
-                "fixedCharge": 2716.66,
+                "fixedCharge": 2838.6,
                 "tiers": [
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 289.75
+                    "pricePerKwh": 298.07
                   }
                 ]
               },
               {
                 "upperLimitKwh": 500.0,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 323.0
+                    "pricePerKwh": 332.05
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 378.34
+                    "pricePerKwh": 388.6
                   }
                 ]
               },
               {
                 "upperLimitKwh": 700.0,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 356.82
+                    "pricePerKwh": 366.61
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 384.17
+                    "pricePerKwh": 394.56
                   }
                 ]
               },
               {
                 "upperLimitKwh": null,
-                "fixedCharge": 3694.88,
+                "fixedCharge": 3860.74,
                 "tiers": [
                   {
                     "sizeKwh": 120.0,
-                    "pricePerKwh": 383.9
+                    "pricePerKwh": 394.28
                   },
                   {
                     "sizeKwh": null,
-                    "pricePerKwh": 400.04
+                    "pricePerKwh": 410.77
                   }
                 ]
               }
