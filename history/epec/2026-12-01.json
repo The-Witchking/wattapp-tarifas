@@ -1,0 +1,165 @@
+{
+  "provider": "EPEC",
+  "variant": "PARCIAL",
+  "sourceFile": "0521-099398_2026 - CT EPEC DISTRIB PARCIAL Y GD  01-dic-2026.pdf",
+  "sourceUrl": "https://drive.google.com/uc?export=download&id=16ewYAnlkZ5RZSPE8ZwTI1IU0qopsuBEX",
+  "schedule": {
+    "name": "EPEC Residencial",
+    "validFrom": "2026-12-01",
+    "minimumBillableKwh": 20.0,
+    "levels": [
+      {
+        "id": "SEF",
+        "name": "Con subsidio",
+        "ranges": [
+          {
+            "upperLimitKwh": 120.0,
+            "fixedCharge": 1927.2312,
+            "tiers": [
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 116.11928
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": 500.0,
+            "fixedCharge": 2676.3537,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 143.73925
+              },
+              {
+                "sizeKwh": 30.0,
+                "pricePerKwh": 189.74859
+              },
+              {
+                "sizeKwh": 50.0,
+                "pricePerKwh": 189.74859
+              },
+              {
+                "sizeKwh": 100.0,
+                "pricePerKwh": 189.74859
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 287.05559
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": 700.0,
+            "fixedCharge": 3889.1725,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 171.86256
+              },
+              {
+                "sizeKwh": 30.0,
+                "pricePerKwh": 219.65194
+              },
+              {
+                "sizeKwh": 50.0,
+                "pricePerKwh": 219.65194
+              },
+              {
+                "sizeKwh": 100.0,
+                "pricePerKwh": 219.65194
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 316.95894
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": null,
+            "fixedCharge": 3889.1725,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 194.36867
+              },
+              {
+                "sizeKwh": 30.0,
+                "pricePerKwh": 248.47479
+              },
+              {
+                "sizeKwh": 50.0,
+                "pricePerKwh": 248.47479
+              },
+              {
+                "sizeKwh": 100.0,
+                "pricePerKwh": 248.47479
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 345.78179
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "NOSEF",
+        "name": "Sin subsidio",
+        "ranges": [
+          {
+            "upperLimitKwh": 120.0,
+            "fixedCharge": 2173.5805,
+            "tiers": [
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 222.78843
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": 500.0,
+            "fixedCharge": 3018.4599,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 253.93894
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 305.82945
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": 700.0,
+            "fixedCharge": 4386.3079,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 285.65713
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 339.55521
+              }
+            ]
+          },
+          {
+            "upperLimitKwh": null,
+            "fixedCharge": 4386.3079,
+            "tiers": [
+              {
+                "sizeKwh": 120.0,
+                "pricePerKwh": 311.04009
+              },
+              {
+                "sizeKwh": null,
+                "pricePerKwh": 372.06235
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -106,7 +106,7 @@ Publicadas: 172 de 202 con cuadro eléctrico (0 enlaces no son cuadros eléctric
 | COOPERATIVA DE LA SERRANITA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE LA TORDILLA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE LABORDE | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
-| COOPERATIVA DE LABOULAYE | No se encontró la fecha de vigencia |
+| COOPERATIVA DE LABOULAYE | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE LAGUNA LARGA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE LAS ACEQUIAS | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE LAS ARRIAS | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
@@ -172,7 +172,7 @@ Publicadas: 172 de 202 con cuadro eléctrico (0 enlaces no son cuadros eléctric
 | COOPERATIVA DE SAN MARCOS SIERRAS | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE SAN MARCOS SUD | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE SANTA CATALINA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
-| COOPERATIVA DE SANTA EUFEMIA | Cuadro vencido: vigente desde 2025-11-01 |
+| COOPERATIVA DE SANTA EUFEMIA | Cuadro vencido: vigente desde 2025-12-01 |
 | COOPERATIVA DE SANTA MÓNICA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE SANTA ROSA DE CALAMUCHITA | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
 | COOPERATIVA DE SARMIENTO | Volúmenes del subsidio incompletos: {1: 300, 2: 300, 5: 300, 6: 300, 7: 300, 8: 300, 12: 300} |
