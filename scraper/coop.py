@@ -99,8 +99,13 @@ def subsidy(text: str) -> tuple[float, dict[int, int]]:
     amount = re.search(r"-\$(\d+(?:\.\d{3})*,\d+)", block)
     if not amount:
         raise ParseError("No se encontró el diferencial del subsidio")
+    # Solo el caso general: "En particular" (Subzona IIa - Cálido) trae otros volúmenes. Hasta nov-2026
+    # cada volumen era un "En general, a los primeros N kWh…"; desde dic-2026 van todos en una frase.
+    general = block[max(block.find("engeneral"), 0):]
+    if (k := general.find("enparticular")) >= 0:
+        general = general[:k]
     volumes: dict[int, int] = {}
-    for m in re.finditer(r"engeneral,alosprimeros[a-z]*\((\d+)\)kwh,?para(?:el|los)mes(?:es)?de(.*?)(?:decada|;)", block):
+    for m in re.finditer(r"alosprimeros[a-z]*\((\d+)\)kwh,?para(?:el|los)mes(?:es)?de(.*?)(?:decada|;)", general):
         for month in re.findall("|".join(MONTHS), m[2]):
             volumes[MONTHS.index(month) + 1] = int(m[1])
     if sorted(volumes) != list(range(1, 13)):

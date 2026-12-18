@@ -84,6 +84,14 @@ class CoopTest(unittest.TestCase):
         self.assertEqual(differential, 97.21)
         self.assertEqual((volumes[1], volumes[3], volumes[9], volumes[10]), (300, 150, 200, 150))
 
+    def test_subsidy_header_single_sentence(self):
+        # Desde dic-2026 los tres volúmenes van en una sola frase "En general, …", y el caso
+        # "En particular" (Subzona IIa) trae otros que no deben pisar a los generales.
+        text = coop.extract_text((FIXTURES / "achiras-2026-12.pdf").read_bytes())
+        differential, volumes = coop.subsidy(text)
+        self.assertEqual(differential, 96.98)
+        self.assertEqual([volumes[m] for m in range(1, 13)], [300, 300, 150, 150, 300, 300, 300, 300, 200, 200, 200, 300])
+
     def test_title_case(self):
         self.assertEqual(coop.title_case("COOPERATIVA DE LAS ACEQUIAS"), "Cooperativa de las Acequias")
 
